@@ -4424,7 +4424,7 @@ dependencies = [
 [[package]]
 name = "pyembed"
 version = "0.27.0-pre"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "dunce",
@@ -4521,8 +4521,8 @@ dependencies = [
 
 [[package]]
 name = "pyoxidizer"
-version = "0.131.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+version = "0.132.0"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anstream 0.6.21",
  "anstyle",
@@ -4582,7 +4582,7 @@ dependencies = [
 [[package]]
 name = "python-oxidized-importer"
 version = "0.11.0-pre"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "memmap2",
@@ -4600,7 +4600,7 @@ dependencies = [
 [[package]]
 name = "python-packaging"
 version = "0.18.0-pre"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "base64 0.22.1",
@@ -4623,7 +4623,7 @@ dependencies = [
 [[package]]
 name = "python-packed-resources"
 version = "0.14.0-pre"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "byteorder",
@@ -5828,7 +5828,7 @@ dependencies = [
 [[package]]
 name = "starlark-dialect-build-targets"
 version = "0.9.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "codemap",
@@ -6319,7 +6319,7 @@ checksum = "e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b"
 [[package]]
 name = "tugger"
 version = "0.19.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "apple-bundles",
@@ -6349,7 +6349,7 @@ dependencies = [
 [[package]]
 name = "tugger-apple"
 version = "0.9.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "goblin 0.10.7",
@@ -6360,7 +6360,7 @@ dependencies = [
 [[package]]
 name = "tugger-binary-analysis"
 version = "0.8.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "byteorder",
@@ -6372,7 +6372,7 @@ dependencies = [
 [[package]]
 name = "tugger-code-signing"
 version = "0.11.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "apple-bundles",
@@ -6394,7 +6394,7 @@ dependencies = [
 [[package]]
 name = "tugger-common"
 version = "0.11.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "fs2",
@@ -6412,7 +6412,7 @@ dependencies = [
 [[package]]
 name = "tugger-rust-toolchain"
 version = "0.14.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "flate2",
@@ -6433,7 +6433,7 @@ dependencies = [
 [[package]]
 name = "tugger-snapcraft"
 version = "0.16.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "duct",
@@ -6447,7 +6447,7 @@ dependencies = [
 [[package]]
 name = "tugger-windows"
 version = "0.11.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "duct",
@@ -6462,7 +6462,7 @@ dependencies = [
 [[package]]
 name = "tugger-windows-codesign"
 version = "0.11.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "duct",
@@ -6477,7 +6477,7 @@ dependencies = [
 [[package]]
 name = "tugger-wix"
 version = "0.17.0"
-source = "git+https://github.com/fram446742/PyOxidizer?rev=5c4461593886cd1b3de95ee0e7e03611add24bd3#5c4461593886cd1b3de95ee0e7e03611add24bd3"
+source = "git+https://github.com/fram446742/PyOxidizer?rev=fc694ae99293dacea43058b5b0f6ce8a6eec3280#fc694ae99293dacea43058b5b0f6ce8a6eec3280"
 dependencies = [
  "anyhow",
  "duct",

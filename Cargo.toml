@@ -13,9 +13,9 @@ edition = "2024"
 # The base fork plus the fixes that are not upstream yet, on the fork's
 # `fixes/upstream` branch (two commits on top of origin/main). When they land
 # upstream, point these at https://github.com/ntamas/PyOxidizer and bump.
-pyoxidizer = { git = "https://github.com/fram446742/PyOxidizer", rev = "5c4461593886cd1b3de95ee0e7e03611add24bd3" }
-python-packaging = { git = "https://github.com/fram446742/PyOxidizer", rev = "5c4461593886cd1b3de95ee0e7e03611add24bd3" }
-pyembed = { git = "https://github.com/fram446742/PyOxidizer", rev = "5c4461593886cd1b3de95ee0e7e03611add24bd3", default-features = false, features = ["serialization", "zipimport"] }
+pyoxidizer = { git = "https://github.com/fram446742/PyOxidizer", rev = "fc694ae99293dacea43058b5b0f6ce8a6eec3280" }
+python-packaging = { git = "https://github.com/fram446742/PyOxidizer", rev = "fc694ae99293dacea43058b5b0f6ce8a6eec3280" }
+pyembed = { git = "https://github.com/fram446742/PyOxidizer", rev = "fc694ae99293dacea43058b5b0f6ce8a6eec3280", default-features = false, features = ["serialization", "zipimport"] }
 
 anyhow = "1.0"
 clap = { version = "4.6", features = ["derive"] }

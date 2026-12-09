@@ -41,8 +41,10 @@ upstream-status:
 upstream-check:
   #!/usr/bin/env bash
   set -eo pipefail
-  git fetch --quiet --no-tags https://github.com/ntamas/PyOxidizer main:refs/remotes/base/main
-  git fetch --quiet --no-tags https://github.com/fram446742/PyOxidizer fixes/upstream:refs/remotes/pin/fixes
+  # The fixes branch is rewritten on every rebase, so its tracking ref needs a
+  # forced fetch.
+  git fetch --quiet --no-tags https://github.com/ntamas/PyOxidizer +main:refs/remotes/base/main
+  git fetch --quiet --no-tags https://github.com/fram446742/PyOxidizer +fixes/upstream:refs/remotes/pin/fixes
   pin={{pin}}
 
   if ! git merge-base --is-ancestor refs/remotes/base/main refs/remotes/pin/fixes; then
